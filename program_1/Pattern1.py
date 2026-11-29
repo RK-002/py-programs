@@ -1,0 +1,4 @@
+#pattern using (*) Right-angle triangle
+n=3
+for i in range(1, n+1):
+    print(" " * (n - i) + "*" * (2 * i - 1))
