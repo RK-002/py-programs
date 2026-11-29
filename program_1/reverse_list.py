@@ -1,4 +1,6 @@
 #reverse the list
-nums=[10, 20, 30, 40, 50]
-nums.reverse()
-print(nums)
+lst = [1, 2, 3, 4, 5]
+
+lst.reverse()
+
+print(lst)
