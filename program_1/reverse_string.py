@@ -1,5 +1,9 @@
 #reverse the accept string
 s = "hello"
+rev = ""
 
-rev = s[::-1]print(rev)
+for i in s:
+    rev = i + rev
+
+    print(rev)
 
