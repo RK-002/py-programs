@@ -1,9 +1,6 @@
 #reverse the accept string
 s = "hello"
-rev = ""
 
-for i in s:
-    rev = i + rev
-
+rev = "".join(reversed(s))
 print(rev)
 
