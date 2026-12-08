@@ -1,9 +1,7 @@
-# Factorial of a number using  while loop
-n = 5
-fact = 1
+# Factorial of a number using  recursion
+def factorial(n):
+    if n == 0:
+        return 1
+    return n * factorial(n - 1)
 
-while n > 0:
-    fact = fact * n
-    n -= 1
-
-print(fact)
+print(factorial(5))
