@@ -5,5 +5,5 @@ rev = "".join(reversed(s))
 
 if s == rev:
     print("Palindrome")
-else:
+else
     print("Not Palindrome")
