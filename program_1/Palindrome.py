@@ -1,9 +1,7 @@
-# Palindrome check using for loop
+# Palindrome check using reverse
 s = "madam"
-rev = ""
 
-for ch in s:
-    rev = ch + rev
+rev = "".join(reversed(s))
 
 if s == rev:
     print("Palindrome")
