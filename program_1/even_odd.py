@@ -1,7 +1,6 @@
-# even or odd number Using bitwise operator (&)
+# even or odd number Using lambda
 n = 7
 
-if n & 1:
-    print("Odd")
-else:
-    print("Even")
+check = lambda x: "Even" if x % 2 == 0 else "Odd"
+
+print(check(n))
