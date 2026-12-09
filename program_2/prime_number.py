@@ -1,14 +1,12 @@
-# Check Prime Number Using while loop
-n = 7
-i = 1
-count = 0
+# Check Prime Number Using function
+def prime(n):
+    if n <= 1:
+        return False
 
-while i <= n:
-    if n % i == 0:
-        count += 1
-    i += 1
+    for i in range(2, n):
+        if n % i == 0:
+            return False
 
-if count == 2:
-    print("Prime")
-else:
-    print("Not Prime")
+    return True
+
+print("Prime" if prime(7) else "Not Prime")
