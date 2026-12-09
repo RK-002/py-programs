@@ -1,8 +1,10 @@
-#Fibonacci Series Using for loop
+#Fibonacci Series Using while loop
 n = 7
 a = 0
 b = 1
+i = 0
 
-for i in range(n):
+while i < n:
     print(a, end=" ")
     a, b = b, a + b
+    i += 1
