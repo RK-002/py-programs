@@ -1,10 +1,8 @@
-#Fibonacci Series Using while loop
-n = 7
-a = 0
-b = 1
-i = 0
+#Fibonacci Series Using recursion
+def fib(n):
+    if n <= 1:
+        return n
+    return fib(n - 1) + fib(n - 2)
 
-while i < n:
-    print(a, end=" ")
-    a, b = b, a + b
-    i += 1
+for i in range(7):
+    print(fib(i), end=" ")
