@@ -1,3 +1,6 @@
-# Find the smallest number in a list using min()
+# Find the smallest number in a list using sort()
 arr = [25, 10, 45, 5, 30]
-print(min(arr))
+
+arr.sort()
+
+print(arr[0])
