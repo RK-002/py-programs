@@ -1,5 +1,7 @@
-# Reverse a number using slicing
+# Reverse a number using for loop
 n = 12345
+rev = ""
 
-rev = str(n)[::-1]
+for i in str(n):
+    rev = i + rev
 print(rev)
