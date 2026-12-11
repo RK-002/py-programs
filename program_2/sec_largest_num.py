@@ -1,9 +1,13 @@
-#Second Largest Number in a List using max() and remove()
+#Second Largest Number in a List using for loop
 arr = [10, 20, 40, 30, 50]
 
-largest = max(arr)
-arr.remove(largest)
+first = second = float('-inf')
 
-second = max(arr)
+for i in arr:
+    if i > first:
+        second = first
+        first = i
+    elif i > second and i != first:
+        second = i
 
 print(second)
