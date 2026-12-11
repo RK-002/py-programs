@@ -1,6 +1,9 @@
-#Second Largest Number in a List using sort()
+#Second Largest Number in a List using max() and remove()
 arr = [10, 20, 40, 30, 50]
 
-arr.sort()
+largest = max(arr)
+arr.remove(largest)
 
-print(arr[-2])
+second = max(arr)
+
+print(second)
