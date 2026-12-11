@@ -1,8 +1,5 @@
-# Sum of digits in a number Using for loop and string
+# Sum of digits in a number Using sum() and map()
 n = 1234
-total = 0
-
-for i in str(n):
-    total += int(i)
+total = sum(map(int, str(n)))
 
 print(total)
