@@ -1,9 +1,7 @@
-# Armstrong Number Using for loop and string
+# Armstrong Number Using sum() and generator
 n = 153
-total = 0
 
-for i in str(n):
-    total += int(i) ** 3
+total = sum(int(i) ** 3 for i in str(n))
 
 if total == n:
     print("Armstrong")
