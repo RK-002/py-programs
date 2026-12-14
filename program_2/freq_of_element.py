@@ -1,5 +1,11 @@
-#Frequency of Each Element in a List Using count()
+#Frequency of Each Element in a List Using dictionary
 arr = [1, 2, 2, 3, 3, 3]
+freq = {}
 
-for i in set(arr):
-    print(i, "=", arr.count(i))
+for i in arr:
+    if i in freq:
+        freq[i] += 1
+    else:
+        freq[i] = 1
+
+print(freq)
