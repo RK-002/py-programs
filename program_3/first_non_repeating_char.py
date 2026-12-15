@@ -1,7 +1,11 @@
-# The First Non-Repeating Character Using count()
+# The First Non-Repeating Character Using dictionary
 s = "programming"
+freq = {}
 
 for i in s:
-    if s.count(i) == 1:
+    freq[i] = freq.get(i, 0) + 1
+
+for i in s:
+    if freq[i] == 1:
         print(i)
         break
