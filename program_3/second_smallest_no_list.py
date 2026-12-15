@@ -1,6 +1,9 @@
-# the Second Smallest Number in a List Using sort()
+# the Second Smallest Number in a List Using min() and remove()
 arr = [10, 5, 20, 8, 15]
 
-arr.sort()
+smallest = min(arr)
+arr.remove(smallest)
 
-print(arr[1])
+second = min(arr)
+
+print(second)
