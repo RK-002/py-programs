@@ -1,9 +1,13 @@
-# the Second Smallest Number in a List Using min() and remove()
+# the Second Smallest Number in a List Using for loop
 arr = [10, 5, 20, 8, 15]
 
-smallest = min(arr)
-arr.remove(smallest)
+first = second = float('inf')
 
-second = min(arr)
+for i in arr:
+    if i < first:
+        second = first
+        first = i
+    elif i < second and i != first:
+        second = i
 
 print(second)
