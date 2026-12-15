@@ -1,18 +1,17 @@
-# Check Whether Two Strings Are Anagrams Using count()
+# Check Whether Two Strings Are Anagrams Using dictionary
 a = "listen"
 b = "silent"
 
-if len(a) == len(b):
-    result = True
+freq1 = {}
+freq2 = {}
 
-    for i in a:
-        if a.count(i) != b.count(i):
-            result = False
-            break
-else:
-    result = False
+for i in a:
+    freq1[i] = freq1.get(i, 0) + 1
 
-if result:
+for i in b:
+    freq2[i] = freq2.get(i, 0) + 1
+
+if freq1 == freq2:
     print("Anagram")
 else:
     print("Not Anagram")
