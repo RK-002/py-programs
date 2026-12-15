@@ -1,11 +1,9 @@
-# The First Non-Repeating Character Using dictionary
+# The First Non-Repeating Character Using list comprehension
 s = "programming"
-freq = {}
 
-for i in s:
-    freq[i] = freq.get(i, 0) + 1
+result = [i for i in s if s.count(i) == 1]
 
-for i in s:
-    if freq[i] == 1:
-        print(i)
-        break
+if result:
+    print(result[0])
+else:
+    print("No non-repeating character")
