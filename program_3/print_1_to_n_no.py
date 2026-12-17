@@ -1,6 +1,7 @@
-#Print numbers from 1 to N Using while loop
+#Print numbers from 1 to N Using ecursion
 def printNumbers(N):
-    i = 1
-    while i <= N:
-        print(i)
-        i += 1
+    if N == 0:
+        return
+
+    printNumbers(N - 1)
+    print(N)
