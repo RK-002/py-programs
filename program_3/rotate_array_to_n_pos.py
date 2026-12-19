@@ -1,9 +1,11 @@
-# Rotate an Array to the Right by N Positions Using pop() and insert()
+# Rotate an Array to the Right by N Positions Using reverse()
 arr = [1, 2, 3, 4, 5]
 n = 2
 
-for i in range(n):
-    x = arr.pop()
-    arr.insert(0, x)
+n = n % len(arr)
+
+arr.reverse()
+arr[:n] = reversed(arr[:n])
+arr[n:] = reversed(arr[n:])
 
 print(arr)
