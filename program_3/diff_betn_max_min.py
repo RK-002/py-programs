@@ -1,14 +1,6 @@
-# Find the Difference Between Maximum and Minimum Using for loop
+# Find the Difference Between Maximum and Minimum Using sort()
 arr = [10, 25, 5, 40, 15]
 
-largest = arr[0]
-smallest = arr[0]
+arr.sort()
 
-for i in arr:
-    if i > largest:
-        largest = i
-
-    if i < smallest:
-        smallest = i
-
-print(largest - smallest)
+print(arr[-1] - arr[0])
