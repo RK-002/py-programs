@@ -1,15 +1,7 @@
-# Find the Largest and Smallest Number in a List Using for loop
+# Find the Largest and Smallest Number in a List Using sort()
 arr = [15, 5, 30, 10, 25]
 
-largest = arr[0]
-smallest = arr[0]
+arr.sort()
 
-for i in arr:
-    if i > largest:
-        largest = i
-
-    if i < smallest:
-        smallest = i
-
-print("Largest:", largest)
-print("Smallest:", smallest)
+print("Smallest:", arr[0])
+print("Largest:", arr[-1])
