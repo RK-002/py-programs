@@ -1,9 +1,11 @@
-# Left Rotate an Array by N Positions Using a loop
+# Left Rotate an Array by N Positions Using reverse operations
 arr = [1, 2, 3, 4, 5]
 n = 2
 
-for i in range(n):
-    x = arr.pop(0)
-    arr.append(x)
+n = n % len(arr)
+
+arr[:n] = reversed(arr[:n])
+arr[n:] = reversed(arr[n:])
+arr.reverse()
 
 print(arr)
