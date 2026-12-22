@@ -1,11 +1,9 @@
-# Find the Length of a List Without Using len() Using a while loop
+# Find the Length of a List Without Using len() Using numerate()
 arr = [10, 20, 30, 40, 50]
 
 count = 0
-i = 0
-
-while i < len(arr):
+for index, value in enumerate(arr):
     count += 1
-    i += 1
+
 
 print(count)
