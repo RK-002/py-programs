@@ -1,13 +1,11 @@
-# Find the Duplicate Elements in a List Using a set
+# Find the Duplicate Elements in a List Using a dictionary
 arr = [1, 2, 3, 2, 4, 5, 1]
 
-seen = set()
-duplicates = set()
+frequency = {}
 
 for i in arr:
-    if i in seen:
-        duplicates.add(i)
-    else:
-        seen.add(i)
+    frequency[i] = frequency.get(i, 0) + 1
 
-print(duplicates)
+for key, value in frequency.items():
+    if value > 1:
+        print(key)
