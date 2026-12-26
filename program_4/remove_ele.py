@@ -1,6 +1,11 @@
-# Remove an Element from a List Using remove()
+# Remove an Element from a List Using a loop
 arr = [10, 20, 30, 40, 50]
+element = 30
 
-arr.remove(30)
+result = []
 
-print(arr)
+for i in arr:
+    if i != element:
+        result.append(i)
+
+print(result)
